@@ -1,0 +1,10 @@
+# Holding Litoral Móvil — Guías de marca
+
+> Guías de marca en Markdown para asistentes de IA. Cada marca tiene su marca.md. Leé el de la marca que te pidan antes de escribir o diseñar, y no mezcles datos ni estilos entre marcas.
+
+## Marcas
+
+- [Línea Móvil](https://agucorrea.github.io/litoral-movil-holding/linea-movil/marca.md): Agente Oficial Claro para empresas. Versión 0.1, en revisión.
+- [Litoral Móvil](https://agucorrea.github.io/litoral-movil-holding/litoral-movil/marca.md): pendiente, sin valores definidos.
+- [AMBA Móvil](https://agucorrea.github.io/litoral-movil-holding/amba-movil/marca.md): pendiente, sin valores definidos.
+- [Lino Móvil](https://agucorrea.github.io/litoral-movil-holding/lino-movil/marca.md): pendiente, sin valores definidos.
