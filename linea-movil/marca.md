@@ -4,18 +4,20 @@
 
 > Línea Móvil es Agente Oficial de Claro Argentina para el segmento empresas: portabilidad, fibra, nube, ciberseguridad y telefonía para PyMEs, corporaciones y organizaciones. Es una marca del holding Litoral Móvil.
 
-**Estado: versión 0.2, en revisión (28/12/2026).** Basada en el logo 2026, las piezas publicadas, Instagram y lineamovil.com.ar. Lo que falta está en "Pendientes".
+**Estado: versión 0.3, en revisión (28/12/2026).** Basada en el logo 2026, el brochure, las piezas publicadas, Instagram y lineamovil.com.ar. Lo que falta está en "Pendientes".
 
 - Versión web: https://agucorrea.github.io/litoral-movil-holding/linea-movil/
 - Este archivo: https://agucorrea.github.io/litoral-movil-holding/linea-movil/marca.md
 - Logos: https://agucorrea.github.io/litoral-movil-holding/linea-movil/logos/ + nombre del archivo
 - Variables de diseño: https://agucorrea.github.io/litoral-movil-holding/linea-movil/tema/tema.css
 - Componentes: https://agucorrea.github.io/litoral-movil-holding/linea-movil/tema/componentes.css
-- Plantilla de flyer: https://agucorrea.github.io/litoral-movil-holding/linea-movil/plantillas/flyer.html
+- Plantillas: https://agucorrea.github.io/litoral-movil-holding/linea-movil/plantillas/ + `flyer.html`, `presupuesto.html` o `propuesta.html`
 
 ## La estética en una línea
 
 **Fondo negro con grilla, texto blanco muy apretado, un solo dato en dorado y el rojo reservado para Claro y la luz de las fotos.**
+
+Hay dos sistemas: **piezas** (negro, para redes y anuncios) y **documentos** (blanco, para presupuestos, propuestas y material impreso).
 
 ## Datos básicos
 
@@ -24,9 +26,14 @@
 | Nombre | Línea Móvil |
 | Qué es | Agente Oficial de Claro Empresas Argentina |
 | Desde | 2018 |
+| Parte de | Litoral Móvil Holding: es su unidad corporativa |
+| Zona | Entre Ríos (Paraná, La Paz, Federación, Concordia, Concepción del Uruguay y Gualeguaychú) y norte de Buenos Aires (San Nicolás, Pergamino y el corredor Zárate–Campana–Pilar hasta el norte del AMBA) |
+| Equipo | 20 colaboradores |
+| Lema | Crecemos. Conectamos. Avanzamos. |
 | Público | Empresas y profesionales con CUIT: PyMEs, corporaciones y organizaciones |
 | Sitio | lineamovil.com.ar |
 | Teléfono | 0810-122-0511 |
+| Mail | comunicaciones@litoralmovil.com.ar |
 | WhatsApp | https://wa.me/5491133163808 |
 | Instagram | https://www.instagram.com/lineamovilok/ |
 | LinkedIn | https://www.linkedin.com/company/l%C3%ADnea-m%C3%B3vil-soluciones-corporativas/ |
@@ -84,9 +91,10 @@ La versión **vertical** (isotipo a la izquierda y el nombre en dos líneas) tie
 
 ### Convivencia con Claro
 
-- Archivos: `logos/claro/claro-blanco.svg` y `logos/claro/claro-rojo.svg`, tomados de claro.com.ar.
-- El logo de Claro va abajo a la derecha, separado del de Línea Móvil. En las piezas institucionales de Instagram van juntos arriba, separados por una línea vertical.
-- Las piezas propias usan la versión "Claro empresas". **Falta el archivo original:** no armarla escribiendo "empresas" debajo del logo. Mientras tanto, usar el logo de Claro solo.
+- `logos/claro/claro-empresas-sobre-negro.svg`: el que se usa en piezas y portadas. Tomado del brochure. Solo sobre negro.
+- `logos/claro/claro-rojo.svg` y `claro-blanco.svg`: Claro solo, tomados de claro.com.ar.
+- El logo de Claro va abajo a la derecha, separado del de Línea Móvil. En portadas y piezas institucionales van juntos, separados por una línea vertical blanca.
+- No hay versión de "Claro empresas" para fondo blanco: en documentos se escribe "Agente Oficial de Claro Empresas". No cambiarle el color.
 - No hay un manual de Claro disponible. No modificar su logo ni sus colores.
 
 ## Paleta
@@ -105,11 +113,11 @@ La versión **vertical** (isotipo a la izquierda y el nombre en dos líneas) tie
 - **Un dato en dorado por bloque.** Si todo es dorado, nada se destaca.
 - El precio va en blanco; el descuento y los gigas, en dorado.
 - El dorado no se usa para texto sobre blanco: no se lee.
-- El rojo no se usa en títulos ni fondos planos. Aparece en el logo de Claro y en la luz de las imágenes.
+- El rojo no se usa en títulos ni fondos planos. En piezas aparece en el logo de Claro y en la luz de las imágenes; en documentos, en el círculo con flecha.
 
 ## Tipografía
 
-Las piezas originales usan una tipografía de la familia **Helvetica** (falta confirmar la versión exacta). Para que todos puedan trabajar sin licencia, este sistema usa **Inter Tight**, gratuita en Google Fonts.
+La tipografía de la marca es **Helvetica**, en Light, Regular y Bold. Diseño la usa en las piezas finales. Para que todos puedan trabajar sin licencia, las plantillas y las IA usan **Inter Tight** 300, 400 y 700, gratuita en Google Fonts.
 
 | Rol | Fuente y peso | Tamaño en 1080 px |
 |---|---|---|
@@ -139,6 +147,23 @@ Las piezas originales usan una tipografía de la familia **Helvetica** (falta co
 | Bloque lateral | Rectángulo blanco de 70 px pegado al borde izquierdo, junto al título | En carátulas |
 
 Referencias: https://agucorrea.github.io/litoral-movil-holding/linea-movil/referencias/servicios-01.jpg, `servicios-02.jpg` y `servicios-03.jpg` en la misma carpeta.
+
+## Documentos
+
+Presupuestos, propuestas y material impreso, en A4.
+
+| Elemento | Cómo es |
+|---|---|
+| Fondo | Blanco. Solo la portada es negra con grilla |
+| Márgenes | 22 mm a los costados |
+| Encabezado | Línea fina gris y, a la derecha, el nombre de la sección en gris |
+| Entrada de sección | Círculo rojo `#E10B17` con flecha y una frase corta que mezcla fina y negrita |
+| Texto | Fino (300), gris muy oscuro `#231F20` |
+| Títulos y cifras | Negrita, `#58595B` o `#231F20` |
+| Lista de servicios | Píldoras con borde gris y círculo dorado a la izquierda |
+| Cierre | Barra de 5 mm con el degradé dorado, al borde inferior |
+
+En documentos el dorado va solo en barras, íconos y líneas, nunca en textos.
 
 ## Formatos
 
@@ -206,12 +231,29 @@ En presupuestos y propuestas no se usan emojis ni hashtags.
 | Plantilla | Estado |
 |---|---|
 | Flyer para promociones | **Lista para revisar:** `plantillas/flyer.html` |
-| Presupuesto | Pendiente |
-| Propuesta de productos | Pendiente |
+| Presupuesto | **Lista para revisar:** `plantillas/presupuesto.html` |
+| Propuesta de productos | **Lista para revisar:** `plantillas/propuesta.html` |
+
+Las tres funcionan igual: se abre la página, se completa el panel y se guarda como PDF. Lo que falta aparece en rojo y hay que completarlo antes de enviar.
+
+**Para una IA:** copiar el HTML, reemplazar el bloque `datos` y agregar `<base href="https://agucorrea.github.io/litoral-movil-holding/linea-movil/plantillas/">` al principio del `<head>` para que tome los estilos. Está listo para capturar cuando aparece `<html data-listo>`. Un documento con datos de clientes se entrega a la persona, nunca se sube a este repositorio.
+
+### Presupuesto
+
+- Precios en números y **sin impuestos**. El total por mes, el pago único y los descuentos se calculan solos.
+- `descuento` es un porcentaje y `meses` es su duración: van siempre juntos. La pieza muestra también el precio que queda después.
+- `validez`, `condiciones` y `ejecutivo` son obligatorios.
+
+### Propuesta de productos
+
+- Portada, situación del cliente, soluciones, inversión opcional y próximos pasos.
+- `situacion` se escribe para cada cliente: qué hace, qué necesita y qué problema tiene hoy.
+- Cada solución lleva nombre, descripción y beneficios, uno por línea. Los nombres salen de la tabla de servicios.
+- Si hay inversión, las condiciones son obligatorias.
 
 ### Flyer
 
-Una persona abre la página, completa el panel y guarda la pieza como PDF. Una IA puede editar el bloque `datos` del archivo o pasar los campos por URL, y capturar `#pieza` con `?solo=1` cuando aparece `<html data-listo>`.
+También acepta los campos por URL. Con `?solo=1` se ve solo la pieza, para capturarla.
 
 | Campo | Qué es |
 |---|---|
@@ -228,27 +270,24 @@ Una persona abre la página, completa el panel y guarda la pieza como PDF. Una I
 
 Ejemplos: https://agucorrea.github.io/litoral-movil-holding/linea-movil/ejemplos/flyer-concepto.png y `flyer-promo-historia.png`, `flyer-promo-cuadrado.png`, `flyer-horizontal.png` en la misma carpeta.
 
-Mientras presupuesto y propuesta estén pendientes, avisar que la plantilla oficial todavía no existe.
-
 ## Sitio web
 
 lineamovil.com.ar usa un estilo propio: Roboto 400 y 500, rojo `#DA291C`, oscuro `#1A1A1A` y botones con radio de 4 px. Vale solo para trabajar en el sitio, no para piezas.
 
 ## Pendientes
 
-- Confirmar la tipografía original.
-- Archivo original de "Claro empresas" y sus reglas para agentes.
+- Reglas de Claro para agentes oficiales.
+- Unificar misión y visión: el brochure y el sitio tienen textos distintos. Hasta entonces, no citarlas.
 - Razón social y datos fiscales para presupuestos.
 - Textos legales aprobados para cada tipo de promoción.
-- Plantillas de presupuesto y propuesta.
 
 ## Para asistentes de IA
 
-1. Fondo negro con grilla, texto blanco y un solo dato en dorado por bloque.
+1. Piezas: fondo negro con grilla, texto blanco y un solo dato en dorado por bloque. Documentos: fondo blanco, texto fino y barra dorada.
 2. Usar el nombre, los servicios, los CTA y los links tal como figuran arriba.
 3. Escribir con voseo, para quien maneja un negocio.
 4. Elegir el logo 2026 según el fondo. Nunca generarlo ni recolorearlo.
-5. Para un flyer, partir de la plantilla y no diseñar de cero.
+5. Para un flyer, un presupuesto o una propuesta, partir de la plantilla y no diseñar de cero.
 6. No inventar promociones, precios ni legales. Si falta un dato, preguntarlo.
 7. No aplicar esta guía a Litoral Móvil, AMBA Móvil ni Lino Móvil.
 8. No publicar datos de clientes.

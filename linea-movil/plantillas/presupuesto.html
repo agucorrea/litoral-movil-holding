@@ -1,0 +1,31 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Línea Móvil · Presupuesto</title>
+<link rel="stylesheet" href="../tema/tema.css"><link rel="stylesheet" href="documento.css">
+<!-- DATOS. Precios en números, sin impuestos. "descuento" es un porcentaje. "unico": precio de pago único por unidad.
+     No subir a GitHub un archivo con datos de clientes. -->
+<script type="application/json" id="datos">
+{
+  "numero": "", "fecha": "", "validez": "",
+  "empresa": "[Empresa]", "cuit": "", "contacto": "", "mail": "",
+  "items": [ { "servicio": "[Servicio o plan]", "detalle": "[Detalle]", "cantidad": 1, "precio": 0, "descuento": 0, "meses": "", "unico": 0 } ],
+  "condiciones": "",
+  "ejecutivo": "", "ejecutivo_contacto": "", "emisor": ""
+}
+</script></head><body><form id="panel"></form><div id="hojas"></div><script src="documento.js"></script><script>
+const r2=n=>Math.round((n+Number.EPSILON)*100)/100;
+function dibujar(){
+  const T=el('div','bloque item titulos',...['Servicio','Cant.','Precio','Desc.','Total por mes'].map(t=>el('span','',t)));T.style.paddingBottom='6px';T.dataset.conSiguiente='';
+  let mes=0,unico=0,regular=0;const filas=D.items.map(i=>{const base=r2(i.cantidad*i.precio),t=r2(base*(1-i.descuento/100)),u=r2(i.cantidad*i.unico);mes=r2(mes+t);regular=r2(regular+base);unico=r2(unico+u);
+    const f=el('div','item',el('div','',el('b','',i.servicio||'—'),el('small','',i.detalle),i.descuento?el('small','',i.meses?`${i.descuento}% OFF ${i.meses}. Después, ${pesos(base)} por mes.`:falta('duración del descuento')):null,u?el('small','',`Pago único: ${pesos(u)}`):null),el('span','',String(i.cantidad)),el('span','',pesos(i.precio)),el('span','',i.descuento?i.descuento+'%':'—'),el('b','',pesos(t)));f.repetir=T;return f});
+  const total=bloque('',el('div','total',el('span','','Total por mes, sin impuestos'),el('b','',pesos(mes))),regular>mes?el('div','chico',`Con el descuento vigente. Precio regular: ${pesos(regular)} por mes.`):null,unico?el('div','total',el('span','','Pago único, sin impuestos'),el('b','',pesos(unico))):null);
+  paginar('Presupuesto'+(D.numero?' '+D.numero:''),[
+    bloque('',logo('negro')),bloque('entrada',flechaRoja(),el('span','','Presupuesto para ',el('b','',D.empresa||falta('empresa')))),
+    bloque('datos',dato('Fecha',fecha(D.fecha),1),dato('Válido hasta',fecha(D.validez),1),dato('CUIT',D.cuit),dato('Contacto',[D.contacto,D.mail].filter(Boolean).join(' · '))),
+    T,...filas,total,
+    titulo('Condiciones'),...(D.condiciones?parrafos(D.condiciones):[bloque('',falta('condiciones de la oferta'))]),
+    bloque('datos',dato('Tu ejecutivo de cuenta',D.ejecutivo,1),dato('Contacto directo',D.ejecutivo_contacto||'0810-122-0511')),
+    bloque('chico',[D.emisor,'Agente Oficial de Claro Empresas. Precios sin impuestos. Documento no válido como factura.'].filter(Boolean).join('. '))]);
+}
+iniciar('Presupuesto',{numero:{t:'Número'},fecha:{t:'Fecha',tipo:'date'},validez:{t:'Válido hasta',tipo:'date'},empresa:{t:'Empresa'},cuit:{t:'CUIT del cliente'},contacto:{t:'Contacto'},mail:{t:'Mail del contacto'},
+ items:{t:'Servicio',lista:{servicio:{t:'Servicio o plan'},detalle:{t:'Detalle'},cantidad:{t:'Cantidad',tipo:'number',def:1},precio:{t:'Precio regular por mes, sin impuestos',tipo:'number'},descuento:{t:'Descuento %',tipo:'number',max:100},meses:{t:'Duración del descuento (ej.: por 12 meses)'},unico:{t:'Pago único por unidad',tipo:'number'}}},
+ condiciones:{t:'Condiciones de la oferta',largo:1},ejecutivo:{t:'Ejecutivo de cuenta'},ejecutivo_contacto:{t:'Teléfono o mail del ejecutivo'},emisor:{t:'Razón social y CUIT de Línea Móvil'}});
+</script></body></html>

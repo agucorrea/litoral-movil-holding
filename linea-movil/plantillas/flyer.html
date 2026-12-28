@@ -33,12 +33,12 @@
 .con-foto.lm-grilla::before{opacity:.75}
 #logo{position:absolute;right:97px;top:107px;width:218px}
 #etiqueta{position:absolute;left:88px;top:171px;max-width:640px}
-#cuerpo{position:absolute;left:88px;right:88px;top:275px;bottom:275px;display:flex;flex-direction:column;justify-content:flex-end;gap:calc(20px*var(--k))}
-#pie{position:absolute;left:88px;right:97px;bottom:171px;display:flex;justify-content:space-between;align-items:center;gap:32px}#claro{height:72px;flex:none}
+#cuerpo{position:absolute;left:88px;right:88px;top:275px;bottom:305px;display:flex;flex-direction:column;justify-content:flex-end;gap:calc(20px*var(--k))}
+#pie{position:absolute;left:88px;right:97px;bottom:171px;display:flex;justify-content:space-between;align-items:center;gap:32px}#claro{height:118px;flex:none}
 #legal{position:absolute;left:88px;right:88px;bottom:62px;text-wrap:balance}
 [data-formato=vertical] #cuerpo{top:300px}
-[data-formato=historia] #logo{top:275px}[data-formato=historia] #etiqueta{top:423px}[data-formato=historia] #cuerpo{top:540px;bottom:375px}[data-formato=historia] #pie{bottom:256px}[data-formato=historia] #legal{bottom:94px}
-[data-formato=horizontal] #logo{right:127px;top:117px}[data-formato=horizontal] #etiqueta{left:116px;top:110px;font-size:38px}[data-formato=horizontal] .lm-flecha{width:53px;height:53px}[data-formato=horizontal] #cuerpo{left:116px;right:420px;top:178px;bottom:190px;justify-content:center;gap:calc(10px*var(--k))}[data-formato=horizontal] #pie{left:98px;right:127px;bottom:97px}[data-formato=horizontal] #legal{bottom:28px}
+[data-formato=historia] #logo{top:275px}[data-formato=historia] #etiqueta{top:423px}[data-formato=historia] #cuerpo{top:540px;bottom:395px}[data-formato=historia] #pie{bottom:256px}[data-formato=historia] #legal{bottom:94px}
+[data-formato=horizontal] #logo{right:127px;top:117px}[data-formato=horizontal] #etiqueta{left:116px;top:110px;font-size:38px}[data-formato=horizontal] .lm-flecha{width:53px;height:53px}[data-formato=horizontal] #cuerpo{left:116px;right:420px;top:178px;bottom:190px;justify-content:center;gap:calc(10px*var(--k))}[data-formato=horizontal] #pie{left:98px;right:127px;bottom:78px}[data-formato=horizontal] #legal{bottom:28px}
 .lm-titulo{font-size:calc(82px*var(--k));text-wrap:balance}.lm-bajada{font-size:calc(42px*var(--k))}
 .condicion{font-size:calc(58px*var(--k));line-height:1}.descuento{font-weight:700;font-size:calc(180px*var(--k));line-height:.86;color:var(--dorado);white-space:nowrap;letter-spacing:-.06em}.duracion{font-size:calc(58px*var(--k));line-height:1}
 .fila{display:flex;align-items:baseline;gap:calc(28px*var(--k));white-space:nowrap}.plan{font-size:calc(70px*var(--k));line-height:1}.plan b{color:var(--dorado);font-size:1.6em}.precio{font-weight:700;font-size:calc(150px*var(--k));line-height:.9}.mes{font-size:calc(46px*var(--k))}
@@ -49,7 +49,7 @@
 @media print{#panel{display:none}#vista{padding:0}body{background:#000;display:block}#pieza{transform:none!important;margin:0!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style></head><body>
 <form id="panel"><h1>Flyer de promociones</h1><div id="campos"></div><button type="button" onclick="print()">Guardar como PDF</button></form>
-<div id="vista"><div id="pieza" class="lm-grilla" data-marco><div id="foto"></div><img id="logo" src="../logos/logo-linea-movil-horizontal-blanco.svg" alt="Línea Móvil"><div id="etiqueta" class="lm-etiqueta"></div><div id="cuerpo"></div><div id="pie"><span id="cta" class="lm-pildora lm-pildora--dorada"></span><img id="claro" src="../logos/claro/claro-blanco.svg" alt="Claro"></div><div id="legal" class="lm-legal"></div></div></div>
+<div id="vista"><div id="pieza" class="lm-grilla" data-marco><div id="foto"></div><img id="logo" src="../logos/logo-linea-movil-horizontal-blanco.svg" alt="Línea Móvil"><div id="etiqueta" class="lm-etiqueta"></div><div id="cuerpo"></div><div id="pie"><span id="cta" class="lm-pildora lm-pildora--dorada"></span><img id="claro" src="../logos/claro/claro-empresas-sobre-negro.svg" alt="Claro empresas"></div><div id="legal" class="lm-legal"></div></div></div>
 <style id="pagina"></style>
 <script>
 const $=id=>document.getElementById(id),D=JSON.parse($('datos').textContent),Q=new URLSearchParams(location.search);

@@ -1,0 +1,32 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Línea Móvil · Propuesta de productos</title>
+<link rel="stylesheet" href="../tema/tema.css"><link rel="stylesheet" href="../tema/componentes.css"><link rel="stylesheet" href="documento.css">
+<!-- DATOS. "beneficios": uno por línea. No inventar velocidades, cobertura ni precios.
+     No subir a GitHub un archivo con datos de clientes. -->
+<script type="application/json" id="datos">
+{
+  "empresa": "[Empresa]", "fecha": "",
+  "situacion": "",
+  "soluciones": [
+    { "nombre": "Portabilidad de flotas", "descripcion": "Pasá las líneas de tu empresa a Claro con los mismos números.", "beneficios": "Capacidad a medida de cada usuario\nControl del gasto por línea\nUna sola cuenta y una sola factura" },
+    { "nombre": "Fibra óptica", "descripcion": "Internet de alta velocidad y baja latencia para que tu empresa trabaje sin interrupciones.", "beneficios": "Velocidad simétrica dedicada" },
+    { "nombre": "Ciberseguridad", "descripcion": "Protegé tu infraestructura, usuarios y datos corporativos.", "beneficios": "" }
+  ],
+  "inversion": "",
+  "pasos": "Revisamos juntos esta propuesta.\nTe enviamos el presupuesto final.\nCoordinamos la implementación.",
+  "ejecutivo": "", "ejecutivo_contacto": "", "legal": ""
+}
+</script></head><body><form id="panel"></form><div id="hojas"></div><script src="documento.js"></script><script>
+const lineas=t=>(t||'').split('\n').map(x=>x.trim()).filter(Boolean);
+function dibujar(){
+  const l=logo('blanco');l.className='';const c=el('img');c.src='../logos/claro/claro-empresas-sobre-negro.svg';c.alt='Claro empresas';
+  hojas.append(el('div','hoja tapa lm-grilla',el('div','marcas',l,c),el('div','lado'),el('h1','','Propuesta para ',el('b','',D.empresa||falta('empresa'))),el('div','bajo',el('span','','www.lineamovil.com.ar'),el('span','',fecha(D.fecha)))));
+  const S=D.soluciones.filter(s=>s.nombre);
+  paginar('Tu empresa',[bloque('entrada',flechaRoja(),el('span','','Lo que ',el('b','','tu operación necesita'))),...(D.situacion?parrafos(D.situacion):[bloque('',falta('situación y necesidades del cliente'))]),
+    bloque('entrada',flechaRoja(),el('span','','Lo que ',el('b','','te proponemos'))),...S.map(s=>{const b=bloque('',el('div','pildora',flechaDorada(),el('span','',s.nombre)));b.style.paddingBottom='10px';return b})]);
+  if(S.length)paginar('Soluciones',S.map(s=>{const u=el('ul','',lineas(s.beneficios).map(x=>el('li','',x))),b=bloque('solucion',flechaDorada(),el('h2','',s.nombre),el('p','',s.descripcion),u.children.length?u:null);b.style.paddingBottom='34px';return b}));
+  const sig=lineas(D.pasos).map((p,i)=>{const n=bloque('datos',el('h2','',String(i+1)),el('p','',p));n.style.gridTemplateColumns='42px 1fr';n.style.alignItems='baseline';return n});
+  paginar('Próximos pasos',[D.inversion?bloque('',el('h3','','Inversión'),el('p','',D.inversion),el('p','chico','Precios sin impuestos.')):null,D.inversion&&!D.legal?bloque('',falta('condiciones de la oferta')):null,sig.length?bloque('entrada',flechaRoja(),el('span','','Cómo ',el('b','','seguimos'))):null,...sig,
+    bloque('',logo('negro')),bloque('datos',dato('Tu ejecutivo de cuenta',D.ejecutivo,1),dato('Contacto directo',D.ejecutivo_contacto||'0810-122-0511')),bloque('gris','Crecemos. Conectamos. Avanzamos.'),...parrafos(D.legal,'chico'),bloque('chico','Agente Oficial de Claro Empresas. Servicios sujetos a disponibilidad técnica y geográfica.')].filter(Boolean));
+}
+iniciar('Propuesta de productos',{empresa:{t:'Empresa'},fecha:{t:'Fecha',tipo:'date'},situacion:{t:'Situación y necesidades del cliente',largo:1},soluciones:{t:'Solución',lista:{nombre:{t:'Nombre'},descripcion:{t:'Descripción',largo:1},beneficios:{t:'Beneficios (uno por línea)',largo:1}}},inversion:{t:'Inversión (opcional)',largo:1},pasos:{t:'Próximos pasos (uno por línea)',largo:1},ejecutivo:{t:'Ejecutivo de cuenta'},ejecutivo_contacto:{t:'Teléfono o mail del ejecutivo'},legal:{t:'Condiciones de la oferta',largo:1}});
+</script></body></html>
