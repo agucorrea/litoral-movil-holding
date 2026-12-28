@@ -5,12 +5,13 @@
 ## Marcas
 
 - [Línea Móvil](https://agucorrea.github.io/litoral-movil-holding/linea-movil/marca.md): Agente Oficial Claro para empresas. Versión 0.3, en revisión.
-- [Litoral Móvil](https://agucorrea.github.io/litoral-movil-holding/litoral-movil/marca.md): pendiente, sin valores definidos.
-- [AMBA Móvil](https://agucorrea.github.io/litoral-movil-holding/amba-movil/marca.md): pendiente, sin valores definidos.
-- [Lino Móvil](https://agucorrea.github.io/litoral-movil-holding/lino-movil/marca.md): pendiente, sin valores definidos.
+- [Litoral Móvil](https://agucorrea.github.io/litoral-movil-holding/litoral-movil/marca.md): minorista, Agente Oficial Claro. Versión 0.1, en revisión.
+- [AMBA Móvil](https://agucorrea.github.io/litoral-movil-holding/amba-movil/marca.md): minorista, Agente Oficial Claro. Versión 0.1, en revisión.
+- [Lino Móvil](https://agucorrea.github.io/litoral-movil-holding/lino-movil/marca.md): minorista, Agente Oficial Claro. Versión 0.1, en revisión.
 
 ## Plantillas
 
 - [Línea Móvil · Flyer para promociones](https://agucorrea.github.io/litoral-movil-holding/linea-movil/plantillas/flyer.html): 1080 × 1080, 1080 × 1350, 1080 × 1920 y 1200 × 628. Campos y uso en su marca.md.
 - [Línea Móvil · Presupuesto](https://agucorrea.github.io/litoral-movil-holding/linea-movil/plantillas/presupuesto.html): A4, calcula totales y descuentos.
 - [Línea Móvil · Propuesta de productos](https://agucorrea.github.io/litoral-movil-holding/linea-movil/plantillas/propuesta.html): A4, con portada, soluciones y próximos pasos.
+- [Pieza de planes minorista](https://agucorrea.github.io/litoral-movil-holding/minorista/pieza-planes.html): 1080 × 1920, para Litoral Móvil, AMBA Móvil y Lino Móvil.

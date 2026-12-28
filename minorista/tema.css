@@ -1,0 +1,13 @@
+/* TEMA MINORISTA · Litoral Móvil, AMBA Móvil y Lino Móvil. Medido sobre las piezas de diciembre de 2026. */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,700;0,900;1,700&family=Roboto+Condensed:wght@400;700&display=block');
+:root {
+  --rojo: #FE0000;            /* fondo y etiqueta de plan */
+  --rojo-medio: #B80000;      /* degradé del fondo */
+  --rojo-oscuro: #8A0000;     /* caja de precio */
+  --amarillo: #F7E600;        /* descuento, regalo y beneficio */
+  --blanco: #FFFFFF;
+  --negro: #0B0B0B;           /* caja de precio en piezas para negocios */
+  --rojo-logo: #E10B17;       /* logo sobre fondo claro */
+  --fuente: 'AMX', 'Fira Sans', Arial, sans-serif;
+  --fuente-legal: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+}

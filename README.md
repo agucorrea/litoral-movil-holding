@@ -5,9 +5,9 @@ Guías de marca para personas y para asistentes de IA.
 | Marca | Estado | Guía |
 |---|---|---|
 | Línea Móvil | 0.3, en revisión | [marca.md](linea-movil/marca.md) |
-| Litoral Móvil | Pendiente | [marca.md](litoral-movil/marca.md) |
-| AMBA Móvil | Pendiente | [marca.md](amba-movil/marca.md) |
-| Lino Móvil | Pendiente | [marca.md](lino-movil/marca.md) |
+| Litoral Móvil | 0.1, en revisión | [marca.md](litoral-movil/marca.md) |
+| AMBA Móvil | 0.1, en revisión | [marca.md](amba-movil/marca.md) |
+| Lino Móvil | 0.1, en revisión | [marca.md](lino-movil/marca.md) |
 
 Sitio: https://agucorrea.github.io/litoral-movil-holding/
 
