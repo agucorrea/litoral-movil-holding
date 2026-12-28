@@ -1,54 +1,25 @@
-/* TEMA DE MARCA · Línea Móvil
-   Valores tomados de los tokens de lineamovil.com.ar (relevado el 28/12/2026).
-   Las piezas y plantillas usan estas variables, nunca valores sueltos. */
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=block');
-
+/* TEMA DE MARCA · Línea Móvil · 0.2
+   Medido sobre las piezas publicadas y el logo 2026. Usar estas variables, nunca valores sueltos. */
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,700;1,400;1,700&family=Roboto+Condensed:wght@400;700&display=block');
 :root {
-  /* Marca */
-  --color-primary: #DA291C;
-  --color-primary-hover: #B01E13;
-  --color-primary-tint: #FEECEB;
-  --color-primary-on-dark: #FF6B5E;   /* texto chico e íconos sobre fondo oscuro */
+  --negro: #000000;
+  --blanco: #FFFFFF;
+  --dorado: #E5CB54;
+  --dorado-oscuro: #996A24;
+  --dorado-claro: #F1DC5C;
+  --degrade-dorado: linear-gradient(90deg, #996A24, #F1DC5C);
+  --rojo: #E10B17;            /* rojo del logo 2026 */
+  --grilla: #252525;
+  --gris-claro: #F1F1F1;      /* fondo claro del manual del logo */
+  --gris-texto: #5C5C5C;      /* texto secundario sobre blanco */
 
-  /* Neutros */
-  --color-dark: #1A1A1A;
-  --color-surface: #FFFFFF;
-  --color-surface-muted: #F5F5F5;
-  --color-text: #1A1A1A;
-  --color-text-secondary: #5C5C5C;
-  --color-text-muted: #8A8A8A;        /* no usar para textos legales */
-  --color-text-inverse: #FFFFFF;
-  --color-border: #E0E0E0;
-  --color-border-strong: #C7C7C7;
+  --fuente: 'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --fuente-legal: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif;
+  --interletra: -.04em;
 
-  /* Estados */
-  --color-success: #1E8E3E;
-  --color-warning: #E6A700;
-  --color-error: #DA291C;
-  --color-info: #1A73E8;
-
-  /* Tipografía */
-  --font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
-  --font-weight-regular: 400;
-  --font-weight-medium: 500;
-  --text-display: 500 36px/44px var(--font-sans);
-  --text-h1: 500 24px/32px var(--font-sans);
-  --text-h2: 500 18px/26px var(--font-sans);
-  --text-body: 400 15px/23px var(--font-sans);
-  --text-caption: 400 12px/18px var(--font-sans);
-  --text-eyebrow: 500 11px/16px var(--font-sans);
-  --text-eyebrow-spacing: .08em;
-
-  /* Espacios (base 4 px) */
-  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px; --space-5: 20px;
-  --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --space-16: 64px;
-
-  /* Formas */
-  --radius-button: 4px;
-  --radius-card: 8px;
-  --radius-modal: 12px;
-  --radius-pill: 999px;
-  --shadow-card: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.04);
-  --shadow-card-hover: 0 4px 12px rgba(0,0,0,.10), 0 2px 4px rgba(0,0,0,.06);
-  --shadow-modal: 0 12px 32px rgba(0,0,0,.18);
+  --celda: 83px;              /* grilla de una pieza de 1080 px de ancho */
+  --linea: 6px;
+  --margen: 88px;
+  --radio-tarjeta: 24px;
+  --radio-pildora: 999px;
 }

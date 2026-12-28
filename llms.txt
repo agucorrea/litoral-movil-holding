@@ -4,7 +4,11 @@
 
 ## Marcas
 
-- [Línea Móvil](https://agucorrea.github.io/litoral-movil-holding/linea-movil/marca.md): Agente Oficial Claro para empresas. Versión 0.1, en revisión.
+- [Línea Móvil](https://agucorrea.github.io/litoral-movil-holding/linea-movil/marca.md): Agente Oficial Claro para empresas. Versión 0.2, en revisión.
 - [Litoral Móvil](https://agucorrea.github.io/litoral-movil-holding/litoral-movil/marca.md): pendiente, sin valores definidos.
 - [AMBA Móvil](https://agucorrea.github.io/litoral-movil-holding/amba-movil/marca.md): pendiente, sin valores definidos.
 - [Lino Móvil](https://agucorrea.github.io/litoral-movil-holding/lino-movil/marca.md): pendiente, sin valores definidos.
+
+## Plantillas
+
+- [Línea Móvil · Flyer para promociones](https://agucorrea.github.io/litoral-movil-holding/linea-movil/plantillas/flyer.html): 1080 × 1080, 1080 × 1350, 1080 × 1920 y 1200 × 628. Campos y uso en su marca.md.
